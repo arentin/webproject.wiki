@@ -1,4 +1,4 @@
-Halo, ini selamat datang di halaman project saya.
+Halo, selamat datang di halaman project saya.
 
 
 
